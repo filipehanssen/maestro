@@ -1,0 +1,25 @@
+{
+  "name": "maestro",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:lan": "HOST=0.0.0.0 node scripts/dev.mjs",
+    "build": "tsc -p tsconfig.json --noEmit && vite build && tsc -p tsconfig.server.json",
+    "start": "node dist-server/server/index.js",
+    "start:lan": "HOST=0.0.0.0 node dist-server/server/index.js",
+    "test": "vitest run",
+    "admin:senha": "tsx scripts/admin-senha.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}

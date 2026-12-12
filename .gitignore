@@ -1,0 +1,23 @@
+node_modules/
+dist/
+dist-server/
+.env
+.conteudo/
+*.local
+.DS_Store
+
+# estado local do /admin
+repertorio-admin.json
+repertorio-admin.json.tmp
+admin-senhas.json
+admin-senhas.json.tmp
+admin-versoes.json
+admin-versoes.json.tmp
+admin-versoes-teste.json
+admin-versoes-teste.json.tmp
+admin-teste.json
+admin-teste.json.tmp
+admin-reposicao.json
+admin-reposicao.json.tmp
+admin-memoria.json
+admin-memoria.json.tmp

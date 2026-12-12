@@ -1,6 +1,6 @@
 # Maestro 1.0
 
-**Maestro 1.0** is an interactive musical guide ((*musical mentor*)), not a music teacher, created by **Filipe Hanssen**, a musician and music teacher since 2013 who gives in-person lessons and is building a virtual music learning platform.
+**Maestro 1.0** is an interactive musical guide (*musical mentor*), not a music teacher, created by **Filipe Hanssen**, a musician and music teacher since 2013 who gives in-person lessons and is building a virtual music learning platform.
 
 ## Objective
 
